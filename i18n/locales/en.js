@@ -29,7 +29,7 @@ export default {
     subtitle: 'Curriculum vitae',
     notFound: "I'm working on it..",
     years: '{years} years of experience',
-    remoteYears: '{years} years of remote working',
+    remoteYears: '{years} years of remote work',
     remote: 'Remote working',
     curiosity: '{number} curiosity',
   },

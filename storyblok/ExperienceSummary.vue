@@ -14,7 +14,7 @@
       </div>
     </div>
 
-    <div v-if="yearsOfRemote" class="badges">
+    <div class="badges">
       <i18n-t keypath="experiences.years" tag="div" scope="global" class="badge-stat">
         <template #years>
           <span>{{ yearsOfExperience }}</span>
@@ -38,8 +38,8 @@
 import type { GenericObject } from '@/types'
 
 // Fixed on purpose, not computed from job dates
-const yearsOfExperience = '10+'
-const { yearsOfRemote } = useStore()
+const yearsOfExperience = '15+'
+const yearsOfRemote = '10+'
 
 defineProps<{
   blok: GenericObject

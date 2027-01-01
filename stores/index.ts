@@ -22,19 +22,6 @@ export const useStore = defineStore('store', {
         : defaultLocale
     },
     lastJobTitle: (state) => state.jobs.find((item) => !item.end_date)?.job_title ?? '',
-    remoteBeginning: (state) => {
-      return (
-        state.jobs
-          .slice()
-          .reverse()
-          .find((item) => item.is_remote)?.start_date ?? ''
-      )
-    },
-    yearsOfRemote() {
-      return getDurationInYears(
-        typeof this.remoteBeginning === 'string' ? this.remoteBeginning : '',
-      )
-    },
   },
   actions: {
     async fetchSpace() {

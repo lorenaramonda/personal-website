@@ -28,7 +28,7 @@ export default {
     title: 'Experiencia',
     subtitle: 'Curriculum vitae',
     notFound: 'Estoy trabajando en ello...',
-    years: '{years} años de esperiencia',
+    years: '{years} años de experiencia',
     remoteYears: '{years} años de trabajo remoto',
     remote: 'Trabajo remoto',
     curiosity: '{number} curiosidad',
