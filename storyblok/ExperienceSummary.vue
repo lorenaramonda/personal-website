@@ -6,9 +6,7 @@
     <div class="experience-summary__content">
       <LongText :blok="blok" />
       <div class="contact-info">
-        <ClientOnly>
-          <ContactAge class="contact-info__item" />
-        </ClientOnly>
+        <ContactAvailability class="contact-info__item" />
         <ContactAddress class="contact-info__item" />
         <ClientOnly>
           <ContactEmail class="contact-info__item" />

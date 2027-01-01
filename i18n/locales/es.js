@@ -21,10 +21,6 @@ export default {
     updatesWarningEmphasis: 'Nuevo contenido',
     reload: 'Recargar',
   },
-  birthday: {
-    annoncement: 'Hoy es mi cumpleaños!',
-    gifts: '¿Sabes lo que me gustaría recibir por mi cumpleaños??',
-  },
   job: {
     title: 'Desarrollador front-end',
   },
@@ -71,7 +67,7 @@ export default {
     subtitle: 'Lo que me gusta hacer',
   },
   misc: {
-    age: '{age} años',
+    availability: '100% remoto · CET',
     years: '{count} año | {count} años',
     months: '{count} mese | {count} meses',
     denmark: 'Danimarca',

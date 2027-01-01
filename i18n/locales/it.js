@@ -22,10 +22,6 @@ export default {
     updatesWarningEmphasis: 'nuovi contenuti',
     reload: 'Ricarica',
   },
-  birthday: {
-    annoncement: 'Oggi è il mio compleanno!',
-    gifts: 'Sai cosa mi piacerebbe ricevere per il mio compleanno?',
-  },
   job: {
     title: 'Sviluppatrice front-end',
   },
@@ -77,7 +73,7 @@ export default {
     subtitle: 'Ciò che mi piace fare',
   },
   misc: {
-    age: '{age} anni',
+    availability: 'Full remote · CET',
     years: '{count} anno | {count} anni',
     months: '{count} mese | {count} mesi',
     denmark: 'Danimarca',
