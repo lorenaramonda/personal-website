@@ -14,7 +14,7 @@
       </div>
     </div>
 
-    <div v-if="yearsOfExperience !== '0' && yearsOfRemote" class="badges">
+    <div v-if="yearsOfRemote" class="badges">
       <i18n-t keypath="experiences.years" tag="div" scope="global" class="badge-stat">
         <template #years>
           <span>{{ yearsOfExperience }}</span>
@@ -37,7 +37,9 @@
 <script setup lang="ts">
 import type { GenericObject } from '@/types'
 
-const { yearsOfExperience, yearsOfRemote } = useStore()
+// Fixed on purpose, not computed from job dates
+const yearsOfExperience = '10+'
+const { yearsOfRemote } = useStore()
 
 defineProps<{
   blok: GenericObject
@@ -96,6 +98,8 @@ defineProps<{
 }
 
 .badges {
+  padding-top: 2rem;
+
   @include mq($from: tablet) {
     display: grid;
     grid-template-columns: repeat(3, 1fr);

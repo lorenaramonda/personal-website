@@ -22,7 +22,6 @@ export const useStore = defineStore('store', {
         : defaultLocale
     },
     lastJobTitle: (state) => state.jobs.find((item) => !item.end_date)?.job_title ?? '',
-    careerBeginning: (state) => state.jobs.slice().reverse()[0]?.start_date ?? '',
     remoteBeginning: (state) => {
       return (
         state.jobs
@@ -30,14 +29,6 @@ export const useStore = defineStore('store', {
           .reverse()
           .find((item) => item.is_remote)?.start_date ?? ''
       )
-    },
-    yearsOfExperience() {
-      const exactYears = getDurationInYears(
-        typeof this.careerBeginning === 'string' ? this.careerBeginning : '',
-      )
-      const multipleOf5 = exactYears % 5
-      const sign = multipleOf5 ? '+' : ''
-      return `${exactYears - multipleOf5}${sign}`
     },
     yearsOfRemote() {
       return getDurationInYears(
