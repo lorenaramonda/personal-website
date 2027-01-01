@@ -1,4 +1,4 @@
-image: node:lts
+image: node:26
 
 variables:
   NODE_ENV: production
@@ -6,6 +6,7 @@ variables:
 
 default:
   before_script:
+    - npm install -g corepack # not bundled with Node since v25
     - corepack enable # install pnpm
     - pnpm install
 
